@@ -1,5 +1,5 @@
 
 ***
 
-**VICTOR WU **
-**User Interface Developer, Toronto**
+VICTOR WU
+User Interface Developer, Toronto
