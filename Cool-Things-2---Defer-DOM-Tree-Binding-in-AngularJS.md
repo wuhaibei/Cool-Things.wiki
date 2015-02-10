@@ -61,3 +61,5 @@ step 2: Transclude the extracted element, Inject the DOM element and Apply $scop
                localScope.$apply();
         })
     }
+
+Full Example Code: https://github.com/wuhaibei/Cool-Things/blob/master/deferUIDisplay.html
